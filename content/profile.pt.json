@@ -1,0 +1,172 @@
+{
+  "locale": "pt",
+  "name": "Wesley Rebouças",
+  "headline": "Engenheiro de Software orientado a produto, construindo soluções úteis com design, clareza e impacto.",
+  "summary": "Construo soluções digitais ponta a ponta, conectando engenharia, produto e experiência do usuário. Minha atuação combina força em frontend, experiência full stack e evolução em liderança técnica e produto.",
+  "location": {
+    "city": "Salvador",
+    "region": "Bahia",
+    "country": "Brasil",
+    "countryCode": "BR"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/wesleyreboucas/",
+    "github": "https://github.com/WesleyReboucas",
+    "email": "wesley.reboucas@gmail.com",
+    "website": "https://wesleyreboucas.com.br",
+    "resume": "/resume/wesley-reboucas-pt.pdf"
+  },
+  "status": "Disponível para conexões profissionais",
+  "companies": ["Ford", "Kinvo", "CREA-BA", "Colégio Antônio Vieira", "SolidarEasy"],
+  "metrics": [
+    {
+      "id": "experience",
+      "value": "Desde 2020",
+      "label": "Desenvolvimento de software"
+    },
+    {
+      "id": "location",
+      "value": "Salvador, BA",
+      "label": "Brasil"
+    },
+    {
+      "id": "focus",
+      "value": "Frontend + Full Stack",
+      "label": "Foco técnico"
+    },
+    {
+      "id": "product",
+      "value": "Produto + UX",
+      "label": "Visão de entrega"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "ford-product-analyst",
+      "company": "Ford Motor Company",
+      "companyUrl": "https://www.linkedin.com/company/ford-motor-company/",
+      "role": "Analista de Produto",
+      "employmentType": "Tempo integral",
+      "startDate": "2025",
+      "endDate": null,
+      "current": true,
+      "location": "Salvador, Bahia, Brasil",
+      "summary": "Atuação na interseção entre produto e tecnologia, evoluindo sistemas internos e fluxos operacionais.",
+      "highlights": [
+        "Conexão entre necessidades de negócio, experiência do usuário e execução técnica.",
+        "Evolução de soluções internas com foco em clareza, eficiência e manutenção."
+      ],
+      "skills": ["Produto", "UX", "Sistemas internos", "Liderança técnica"]
+    },
+    {
+      "id": "kinvo-software-developer",
+      "company": "Kinvo",
+      "companyUrl": "https://www.linkedin.com/company/kinvoapp/",
+      "role": "Desenvolvedor de Software Júnior",
+      "employmentType": "Tempo integral",
+      "startDate": "2022",
+      "endDate": "2023",
+      "current": false,
+      "location": "Salvador, Bahia, Brasil",
+      "summary": "Desenvolvimento e manutenção do aplicativo mobile de investimentos, com foco em novas funcionalidades e qualidade estrutural.",
+      "highlights": [
+        "Refatoração da camada de serviços e evolução da manutenibilidade do aplicativo.",
+        "Implementação de funcionalidades para metas de carteira de investimentos."
+      ],
+      "skills": ["React Native", "TypeScript", "Jest", "Redux"]
+    },
+    {
+      "id": "ford-systems-engineer-intern",
+      "company": "Ford Motor Company",
+      "companyUrl": "https://www.linkedin.com/company/ford-motor-company/",
+      "role": "Estagiário de Engenharia de Sistemas",
+      "employmentType": "Estágio",
+      "startDate": "2021",
+      "endDate": "2022",
+      "current": false,
+      "location": "Salvador, Bahia, Brasil",
+      "summary": "Desenvolvimento de soluções web e apoio a sistemas internos para documentação e colaboração entre equipes.",
+      "highlights": [
+        "Criação de uma plataforma para compartilhamento de processos e documentação.",
+        "Contribuição frontend em uma aplicação interna de caronas para colaboradores."
+      ],
+      "skills": ["AngularJS", "Node.js", "PostgreSQL", "Power Apps"]
+    },
+    {
+      "id": "crea-mobile-developer",
+      "company": "CREA-BA",
+      "companyUrl": "https://www.linkedin.com/company/crea-ba/",
+      "role": "Estagiário de Desenvolvimento Mobile",
+      "employmentType": "Estágio",
+      "startDate": "2020",
+      "endDate": "2021",
+      "current": false,
+      "location": "Salvador, Bahia, Brasil",
+      "summary": "Desenvolvimento frontend do aplicativo móvel de fiscalização, com melhorias de interface e fluxo de uso.",
+      "highlights": [
+        "Implementação da interface do aplicativo com Ionic e Angular.",
+        "Aprimoramentos de UX para tornar o fluxo de fiscalização mais claro."
+      ],
+      "skills": ["Ionic", "Angular", "TypeScript", "Git"]
+    }
+  ],
+  "education": [
+    {
+      "id": "computer-engineering",
+      "degree": "Engenharia de Computação",
+      "field": "Computação e Engenharia"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Design Systems"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "skills": ["Node.js", "APIs REST", "PostgreSQL", "Integrações"]
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile",
+      "skills": ["React Native", "Ionic", "Aplicações multiplataforma"]
+    },
+    {
+      "id": "product-ux",
+      "title": "Produto e UX",
+      "skills": ["Descoberta de produto", "UX", "Sistemas internos", "Automação de processos"]
+    },
+    {
+      "id": "technical-leadership",
+      "title": "Liderança Técnica",
+      "skills": ["Decisões técnicas", "Mentoria", "Colaboração multifuncional", "Qualidade de entrega"]
+    },
+    {
+      "id": "cloud-infrastructure",
+      "title": "Cloud e Infraestrutura",
+      "skills": ["Vercel", "CI/CD", "GitHub Actions", "Fundamentos de cloud"]
+    },
+    {
+      "id": "quality-security",
+      "title": "Qualidade e Segurança",
+      "skills": ["Testes automatizados", "Acessibilidade", "Code review", "Boas práticas de segurança"]
+    }
+  ],
+  "certifications": [],
+  "awards": [],
+  "languages": [
+    {
+      "id": "portuguese",
+      "name": "Português",
+      "proficiency": "Nativo"
+    },
+    {
+      "id": "english",
+      "name": "Inglês",
+      "proficiency": "Profissional"
+    }
+  ]
+}
+

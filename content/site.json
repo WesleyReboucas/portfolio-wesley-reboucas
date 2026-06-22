@@ -1,0 +1,11 @@
+{
+  "domain": "wesleyreboucas.com.br",
+  "defaultLocale": "pt",
+  "availableLocales": ["pt", "en"],
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/wesleyreboucas/",
+    "github": "https://github.com/WesleyReboucas",
+    "email": "wesley.reboucas@gmail.com"
+  }
+}
+

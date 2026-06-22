@@ -26,9 +26,13 @@ Rotas iniciais:
 ```bash
 npm run lint
 npm run typecheck
+npm run validate:content
 npm run build
 ```
 
+Os dados versionados ficam em `content/`. O build valida esses arquivos com
+Zod antes da compilação do Next.js.
+
 ## Status
 
-Fase 2 — Design System.
+Fase 3 — Conteúdo estruturado e validação.

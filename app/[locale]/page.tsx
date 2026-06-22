@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 
 import { Footer, Header, HeroSection } from "@/components/organisms";
+import { getProfile, getSite } from "@/lib/data";
 
 const pageContent = {
   pt: {
@@ -9,18 +10,9 @@ const pageContent = {
       github: "GitHub",
       linkedin: "LinkedIn",
     },
-    footer: {
-      copyright: `© ${new Date().getFullYear()} Wesley Rebouças`,
-      credit: "Projetado e desenvolvido por Wesley Rebouças.",
-    },
-    headline:
-      "Engenheiro de Software orientado a produto, construindo soluções úteis com design, clareza e impacto.",
     label: "Portfólio profissional",
     menuLabel: "Navegação principal",
-    name: "Wesley Rebouças",
-    status: "Design system configurado",
-    summary:
-      "A estrutura visual está pronta para receber o conteúdo profissional nas próximas fases.",
+    credit: "Projetado e desenvolvido por Wesley Rebouças.",
   },
   en: {
     actions: {
@@ -28,18 +20,9 @@ const pageContent = {
       github: "GitHub",
       linkedin: "LinkedIn",
     },
-    footer: {
-      copyright: `© ${new Date().getFullYear()} Wesley Rebouças`,
-      credit: "Designed and built by Wesley Rebouças.",
-    },
-    headline:
-      "Product-minded Full Stack Engineer building useful software with design, clarity and impact.",
     label: "Professional portfolio",
     menuLabel: "Main navigation",
-    name: "Wesley Rebouças",
-    status: "Design system configured",
-    summary:
-      "The visual foundation is ready to receive professional content in the next phases.",
+    credit: "Designed and built by Wesley Rebouças.",
   },
 } as const;
 
@@ -57,6 +40,8 @@ export default async function LocalePage({ params }: LocalePageProps) {
   }
 
   const content = pageContent[locale];
+  const profile = getProfile(locale);
+  const site = getSite();
   const homeHref = `/${locale}`;
 
   return (
@@ -71,63 +56,63 @@ export default async function LocalePage({ params }: LocalePageProps) {
         <HeroSection
           actions={[
             {
-              href: "https://www.linkedin.com/in/wesleyreboucas/",
+              href: site.social.linkedin,
               icon: "external",
               variant: "primary",
               children: content.actions.linkedin,
             },
             {
-              href: "https://github.com/WesleyReboucas",
+              href: site.social.github,
               icon: "external",
               variant: "secondary",
               children: content.actions.github,
             },
             {
-              href: "mailto:wesley.reboucas@gmail.com",
+              href: `mailto:${site.social.email}`,
               icon: "email",
               variant: "ghost",
               children: content.actions.contact,
             },
           ]}
-          headline={content.headline}
+          headline={profile.headline}
           label={content.label}
-          name={content.name}
+          name={profile.name}
           socialLinks={[
             {
-              href: "https://www.linkedin.com/in/wesleyreboucas/",
+              href: site.social.linkedin,
               icon: "linkedin",
               label: "LinkedIn",
             },
             {
-              href: "https://github.com/WesleyReboucas",
+              href: site.social.github,
               icon: "github",
               label: "GitHub",
             },
             {
-              href: "mailto:wesley.reboucas@gmail.com",
+              href: `mailto:${site.social.email}`,
               icon: "email",
               label: "Email",
             },
           ]}
-          status={content.status}
-          summary={content.summary}
+          status={profile.status}
+          summary={profile.summary}
         />
       </main>
       <Footer
-        copyright={content.footer.copyright}
-        credit={content.footer.credit}
+        copyright={`© ${new Date().getFullYear()} ${profile.name}`}
+        credit={content.credit}
         homeHref={homeHref}
         links={[
           {
-            href: "https://www.linkedin.com/in/wesleyreboucas/",
+            href: site.social.linkedin,
             label: "LinkedIn",
           },
           {
-            href: "https://github.com/WesleyReboucas",
+            href: site.social.github,
             label: "GitHub",
           },
           {
-            href: "mailto:wesley.reboucas@gmail.com",
+            href: `mailto:${site.social.email}`,
             label: "Email",
           },
         ]}

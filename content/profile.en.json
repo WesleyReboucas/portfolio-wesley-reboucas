@@ -1,0 +1,172 @@
+{
+  "locale": "en",
+  "name": "Wesley Rebouças",
+  "headline": "Product-minded Full Stack Engineer building useful software with design, clarity and impact.",
+  "summary": "I build end-to-end digital solutions connecting engineering, product and user experience. My work combines frontend strength, full stack experience and growing responsibility in technical leadership and product.",
+  "location": {
+    "city": "Salvador",
+    "region": "Bahia",
+    "country": "Brazil",
+    "countryCode": "BR"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/wesleyreboucas/",
+    "github": "https://github.com/WesleyReboucas",
+    "email": "wesley.reboucas@gmail.com",
+    "website": "https://wesleyreboucas.com.br",
+    "resume": "/resume/wesley-reboucas-en.pdf"
+  },
+  "status": "Open to professional connections",
+  "companies": ["Ford", "Kinvo", "CREA-BA", "Colégio Antônio Vieira", "SolidarEasy"],
+  "metrics": [
+    {
+      "id": "experience",
+      "value": "Since 2020",
+      "label": "Software development"
+    },
+    {
+      "id": "location",
+      "value": "Salvador, BA",
+      "label": "Brazil"
+    },
+    {
+      "id": "focus",
+      "value": "Frontend + Full Stack",
+      "label": "Technical focus"
+    },
+    {
+      "id": "product",
+      "value": "Product + UX",
+      "label": "Delivery mindset"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "ford-product-analyst",
+      "company": "Ford Motor Company",
+      "companyUrl": "https://www.linkedin.com/company/ford-motor-company/",
+      "role": "Product Analyst",
+      "employmentType": "Full-time",
+      "startDate": "2025",
+      "endDate": null,
+      "current": true,
+      "location": "Salvador, Bahia, Brazil",
+      "summary": "Working at the intersection of product and technology, improving internal systems and operational workflows.",
+      "highlights": [
+        "Connecting business needs, user experience and technical execution.",
+        "Evolving internal solutions with a focus on clarity, efficiency and maintainability."
+      ],
+      "skills": ["Product", "UX", "Internal systems", "Technical leadership"]
+    },
+    {
+      "id": "kinvo-software-developer",
+      "company": "Kinvo",
+      "companyUrl": "https://www.linkedin.com/company/kinvoapp/",
+      "role": "Junior Software Developer",
+      "employmentType": "Full-time",
+      "startDate": "2022",
+      "endDate": "2023",
+      "current": false,
+      "location": "Salvador, Bahia, Brazil",
+      "summary": "Developed and maintained an investment mobile application, focusing on product features and structural quality.",
+      "highlights": [
+        "Refactored the service layer and improved application maintainability.",
+        "Implemented investment portfolio goal features."
+      ],
+      "skills": ["React Native", "TypeScript", "Jest", "Redux"]
+    },
+    {
+      "id": "ford-systems-engineer-intern",
+      "company": "Ford Motor Company",
+      "companyUrl": "https://www.linkedin.com/company/ford-motor-company/",
+      "role": "Systems Engineering Intern",
+      "employmentType": "Internship",
+      "startDate": "2021",
+      "endDate": "2022",
+      "current": false,
+      "location": "Salvador, Bahia, Brazil",
+      "summary": "Built web solutions and supported internal systems for documentation and collaboration across teams.",
+      "highlights": [
+        "Created a platform for sharing processes and engineering documentation.",
+        "Contributed frontend work to an internal employee carpooling application."
+      ],
+      "skills": ["AngularJS", "Node.js", "PostgreSQL", "Power Apps"]
+    },
+    {
+      "id": "crea-mobile-developer",
+      "company": "CREA-BA",
+      "companyUrl": "https://www.linkedin.com/company/crea-ba/",
+      "role": "Mobile Development Intern",
+      "employmentType": "Internship",
+      "startDate": "2020",
+      "endDate": "2021",
+      "current": false,
+      "location": "Salvador, Bahia, Brazil",
+      "summary": "Developed the frontend of a mobile inspection application, improving its interface and usage flow.",
+      "highlights": [
+        "Implemented the application interface with Ionic and Angular.",
+        "Improved UX to make the inspection workflow clearer."
+      ],
+      "skills": ["Ionic", "Angular", "TypeScript", "Git"]
+    }
+  ],
+  "education": [
+    {
+      "id": "computer-engineering",
+      "degree": "Computer Engineering",
+      "field": "Computing and Engineering"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Design Systems"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "skills": ["Node.js", "REST APIs", "PostgreSQL", "Integrations"]
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile",
+      "skills": ["React Native", "Ionic", "Cross-platform applications"]
+    },
+    {
+      "id": "product-ux",
+      "title": "Product & UX",
+      "skills": ["Product discovery", "UX", "Internal systems", "Process automation"]
+    },
+    {
+      "id": "technical-leadership",
+      "title": "Technical Leadership",
+      "skills": ["Technical decisions", "Mentoring", "Cross-functional collaboration", "Delivery quality"]
+    },
+    {
+      "id": "cloud-infrastructure",
+      "title": "Cloud & Infrastructure",
+      "skills": ["Vercel", "CI/CD", "GitHub Actions", "Cloud fundamentals"]
+    },
+    {
+      "id": "quality-security",
+      "title": "Quality & Security",
+      "skills": ["Automated testing", "Accessibility", "Code review", "Security practices"]
+    }
+  ],
+  "certifications": [],
+  "awards": [],
+  "languages": [
+    {
+      "id": "portuguese",
+      "name": "Portuguese",
+      "proficiency": "Native"
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "proficiency": "Professional"
+    }
+  ]
+}
+
