@@ -1,0 +1,33 @@
+:root {
+  --portfolio-color-black: #050505;
+  --portfolio-color-soft-black: #0b0b0d;
+  --portfolio-color-dark-gray: #141417;
+  --portfolio-color-graphite: #1c1c1e;
+  --portfolio-color-white: #ffffff;
+  --portfolio-color-off-white: #f5f5f7;
+  --portfolio-color-light-gray: #e8e8ed;
+  --portfolio-color-medium-gray: #86868b;
+  --portfolio-color-text-gray: #515154;
+  --portfolio-color-border-gray: #d2d2d7;
+  --portfolio-color-accent-green: #34c759;
+  --portfolio-color-accent-blue: #0071e3;
+
+  --portfolio-font-sans:
+    Inter, Geist, -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "SF Pro Text", "Segoe UI", sans-serif;
+
+  --portfolio-container-page: 80rem;
+
+  --portfolio-radius-small: 0.5rem;
+  --portfolio-radius-medium: 1rem;
+  --portfolio-radius-large: 1.5rem;
+  --portfolio-radius-button: 0.75rem;
+  --portfolio-radius-pill: 999px;
+
+  --portfolio-duration-fast: 120ms;
+  --portfolio-duration-default: 200ms;
+  --portfolio-duration-slow: 320ms;
+
+  --portfolio-space-section-mobile: 6rem;
+  --portfolio-space-section: 8rem;
+}
