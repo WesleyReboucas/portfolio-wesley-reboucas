@@ -1,7 +1,13 @@
 import { notFound } from "next/navigation";
 
 import { HomeTemplate } from "@/components/templates";
-import { getProfile, getSite, type Locale } from "@/lib/data";
+import {
+  getFeaturedProjects,
+  getProfile,
+  getSite,
+  type Locale,
+} from "@/lib/data";
+import { toProjectCards } from "@/lib/github";
 import type { Experience } from "@/schemas";
 
 const pageContent = {
@@ -44,10 +50,9 @@ const pageContent = {
       title: "Evidência técnica com contexto.",
       description:
         "Projetos públicos selecionados por relevância, qualidade de execução e relação com meu posicionamento profissional.",
-      emptyTitle: "Projetos públicos disponíveis no GitHub.",
-      emptyDescription:
-        "A curadoria detalhada será apresentada aqui. Enquanto isso, os repositórios públicos continuam acessíveis diretamente no GitHub.",
-      githubAction: "Explorar GitHub",
+      githubAction: "Ver no GitHub",
+      demoAction: "Abrir demo",
+      allAction: "Ver todos os projetos",
     },
     skills: {
       label: "Competências",
@@ -115,10 +120,9 @@ const pageContent = {
       title: "Technical evidence with context.",
       description:
         "Public projects selected for relevance, execution quality and alignment with my professional positioning.",
-      emptyTitle: "Public projects available on GitHub.",
-      emptyDescription:
-        "A detailed curation will be presented here. Public repositories remain available directly on GitHub in the meantime.",
-      githubAction: "Explore GitHub",
+      githubAction: "View on GitHub",
+      demoAction: "Open demo",
+      allAction: "View all projects",
     },
     skills: {
       label: "Skills",
@@ -173,6 +177,7 @@ export default async function LocalePage({ params }: LocalePageProps) {
   const content = pageContent[typedLocale];
   const profile = getProfile(typedLocale);
   const site = getSite();
+  const featuredProjects = getFeaturedProjects();
   const homeHref = `/${typedLocale}`;
   const emailHref = `mailto:${site.social.email}`;
 
@@ -292,17 +297,16 @@ export default async function LocalePage({ params }: LocalePageProps) {
       }}
       projects={{
         description: content.projects.description,
-        emptyState: {
-          description: content.projects.emptyDescription,
-          link: {
-            href: site.social.github,
-            label: content.projects.githubAction,
-          },
-          title: content.projects.emptyTitle,
-        },
         label: content.projects.label,
-        projects: [],
+        projects: toProjectCards(featuredProjects, {
+          demo: content.projects.demoAction,
+          github: content.projects.githubAction,
+        }),
         title: content.projects.title,
+        viewAll: {
+          href: `/${typedLocale}/projects`,
+          label: content.projects.allAction,
+        },
       }}
       resume={{
         actions: [

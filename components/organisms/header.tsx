@@ -12,6 +12,10 @@ export type NavigationItem = {
 type HeaderProps = {
   activeLocale: "pt" | "en";
   homeHref: string;
+  languageHrefs?: {
+    en: string;
+    pt: string;
+  };
   menuLabel: string;
   navigation: NavigationItem[];
 };
@@ -19,12 +23,16 @@ type HeaderProps = {
 export function Header({
   activeLocale,
   homeHref,
+  languageHrefs = {
+    en: "/en",
+    pt: "/pt",
+  },
   menuLabel,
   navigation,
 }: HeaderProps) {
   const languages = [
-    { href: "/pt", label: "PT", locale: "pt" as const },
-    { href: "/en", label: "EN", locale: "en" as const },
+    { href: languageHrefs.pt, label: "PT", locale: "pt" as const },
+    { href: languageHrefs.en, label: "EN", locale: "en" as const },
   ];
 
   return (

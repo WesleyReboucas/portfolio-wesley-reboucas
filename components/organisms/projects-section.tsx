@@ -14,6 +14,10 @@ export type ProjectCardData = {
   href: string;
   linkLabel: string;
   name: string;
+  secondaryLink?: {
+    href: string;
+    label: string;
+  };
   technologies: string[];
 };
 
@@ -78,6 +82,7 @@ export function ProjectsSection({
                 <ProjectMeta
                   href={project.href}
                   linkLabel={project.linkLabel}
+                  secondaryLink={project.secondaryLink}
                   technologies={project.technologies}
                 />
               </article>

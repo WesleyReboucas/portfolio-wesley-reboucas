@@ -4,9 +4,12 @@ import { resolve } from "node:path";
 import type { ZodType } from "zod";
 
 import {
+  featuredProjectsSchema,
+  projectsSchema,
   productsSchema,
   profileSchema,
   siteSchema,
+  type Project,
   type Profile,
   type Site,
 } from "../schemas";
@@ -21,6 +24,11 @@ const contentDefinitions: ContentDefinition[] = [
   { path: "content/profile.pt.json", schema: profileSchema },
   { path: "content/profile.en.json", schema: profileSchema },
   { path: "content/products.json", schema: productsSchema },
+  { path: "content/projects.json", schema: projectsSchema },
+  {
+    path: "content/featured-projects.json",
+    schema: featuredProjectsSchema,
+  },
 ];
 
 async function readJson(path: string): Promise<unknown> {
@@ -96,6 +104,29 @@ function validateSiteProfiles(site: Site, profiles: Profile[]) {
   }
 }
 
+function validateFeaturedProjects(
+  projects: Project[],
+  featuredProjectIds: string[],
+) {
+  const projectsById = new Map(projects.map((project) => [project.id, project]));
+
+  for (const projectId of featuredProjectIds) {
+    const project = projectsById.get(projectId);
+
+    if (!project) {
+      throw new Error(
+        `Featured project "${projectId}" does not exist in projects.json`,
+      );
+    }
+
+    if (project.archived || project.fork) {
+      throw new Error(
+        `Featured project "${projectId}" cannot be archived or forked`,
+      );
+    }
+  }
+}
+
 async function main() {
   const validated = new Map<string, unknown>();
   const errors: string[] = [];
@@ -128,12 +159,17 @@ async function main() {
   const site = validated.get("content/site.json") as Site;
   const profilePt = validated.get("content/profile.pt.json") as Profile;
   const profileEn = validated.get("content/profile.en.json") as Profile;
+  const projects = validated.get("content/projects.json") as Project[];
+  const featuredProjectIds = validated.get(
+    "content/featured-projects.json",
+  ) as string[];
 
   validateProfilePair(profilePt, profileEn);
   validateSiteProfiles(site, [profilePt, profileEn]);
+  validateFeaturedProjects(projects, featuredProjectIds);
 
   console.log(
-    `Content valid: ${contentDefinitions.length} files, ${profilePt.experiences.length} experiences, ${profilePt.skillGroups.length} skill groups.`,
+    `Content valid: ${contentDefinitions.length} files, ${profilePt.experiences.length} experiences, ${profilePt.skillGroups.length} skill groups, ${projects.length} projects.`,
   );
 }
 
@@ -141,4 +177,3 @@ main().catch((error: unknown) => {
   console.error(error instanceof Error ? error.message : error);
   process.exitCode = 1;
 });
-

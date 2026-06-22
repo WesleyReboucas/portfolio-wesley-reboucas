@@ -3,12 +3,17 @@ import { Badge, LinkText } from "@/components/atoms";
 type ProjectMetaProps = {
   href: string;
   linkLabel: string;
+  secondaryLink?: {
+    href: string;
+    label: string;
+  };
   technologies: string[];
 };
 
 export function ProjectMeta({
   href,
   linkLabel,
+  secondaryLink,
   technologies,
 }: ProjectMetaProps) {
   return (
@@ -22,10 +27,20 @@ export function ProjectMeta({
           </li>
         ))}
       </ul>
-      <LinkText className="mt-6 text-light-gray" href={href} icon="external">
-        {linkLabel}
-      </LinkText>
+      <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+        <LinkText className="text-light-gray" href={href} icon="external">
+          {linkLabel}
+        </LinkText>
+        {secondaryLink ? (
+          <LinkText
+            className="text-light-gray"
+            href={secondaryLink.href}
+            icon="external"
+          >
+            {secondaryLink.label}
+          </LinkText>
+        ) : null}
+      </div>
     </div>
   );
 }
-

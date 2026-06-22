@@ -20,6 +20,8 @@ Rotas iniciais:
 
 - `http://localhost:3000/pt`
 - `http://localhost:3000/en`
+- `http://localhost:3000/pt/projects`
+- `http://localhost:3000/en/projects`
 
 ## Validação
 
@@ -27,6 +29,7 @@ Rotas iniciais:
 npm run lint
 npm run typecheck
 npm run validate:content
+npm run sync:github
 npm run build
 ```
 
@@ -35,4 +38,4 @@ Zod antes da compilação do Next.js.
 
 ## Status
 
-Fase 4 — Home.
+Fase 5 — Projetos do GitHub.

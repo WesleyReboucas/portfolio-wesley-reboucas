@@ -1,0 +1,499 @@
+[
+  {
+    "id": "portfolio-wesley-reboucas",
+    "name": "portfolio-wesley-reboucas",
+    "description": "🚀✨🪐 Wesley Reboucas - Where creativity meets code. Explore my projects and my journey in software development.",
+    "technologies": [
+      "TypeScript"
+    ],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/portfolio-wesley-reboucas",
+    "demoUrl": "https://www.wesleyreboucas.com.br/",
+    "updatedAt": "2024-03-08T19:41:06Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "cinetopia",
+    "name": "Cinetopia",
+    "description": "💜 🎬🍿 Cinetopia - Movie magic in your hands. An Alura project, which offers perfect synopsis and recommendations for an incomparable cinematic experience.",
+    "technologies": [
+      "Swift",
+      "Alura",
+      "App",
+      "Cinetopia",
+      "iOS",
+      "Movies",
+      "Viewcode"
+    ],
+    "language": "Swift",
+    "topics": [
+      "alura",
+      "app",
+      "cinetopia",
+      "ios",
+      "movies",
+      "swift",
+      "viewcode"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/Cinetopia",
+    "demoUrl": null,
+    "updatedAt": "2024-01-18T19:37:05Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "vollmed",
+    "name": "Vollmed",
+    "description": "🩵 🩺💻 Vollmed - Simplifying Medical Appointment Management - The Vollmed is a project created by Alura with the intention of creating an app to schedule medical appointments.",
+    "technologies": [
+      "Swift",
+      "Alura",
+      "iOS",
+      "Node.js",
+      "SwiftUI",
+      "Vollmed"
+    ],
+    "language": "Swift",
+    "topics": [
+      "alura",
+      "ios",
+      "nodejs",
+      "swiftui",
+      "vollmed"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/Vollmed",
+    "demoUrl": null,
+    "updatedAt": "2023-11-21T14:24:50Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "memoteca",
+    "name": "memoteca",
+    "description": "💭 🧠📚 Memoteca - Preserve your thoughts. Your sanctuary for curated musings and reflections, ensuring no idea is ever forgotten.",
+    "technologies": [
+      "TypeScript",
+      "Alura",
+      "Angular",
+      "Memoteca"
+    ],
+    "language": "TypeScript",
+    "topics": [
+      "alura",
+      "angular",
+      "memoteca",
+      "typescript"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/memoteca",
+    "demoUrl": null,
+    "updatedAt": "2024-04-01T14:25:31Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "chefdelivery",
+    "name": "ChefDelivery",
+    "description": "❤️🍲🚀 Chef Delivery - Gourmet Cuisine at Your Fingertips - The Chef Delivery is a project created by Alura with the intention of creating a food delivery app interface.",
+    "technologies": [
+      "Swift",
+      "Alamofire",
+      "Alura",
+      "iOS",
+      "SwiftUI"
+    ],
+    "language": "Swift",
+    "topics": [
+      "alamofire",
+      "alura",
+      "ios",
+      "swiftui"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/ChefDelivery",
+    "demoUrl": null,
+    "updatedAt": "2023-11-21T14:00:28Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "iquiz",
+    "name": "iQuiz",
+    "description": "💜🧠 iQuiz - Challenge Your Mind! - The iQuiz is a project created by Alura with the intention of creating a quiz app interface. | 🔴 Stopped",
+    "technologies": [
+      "Swift",
+      "Alura",
+      "iOS"
+    ],
+    "language": "Swift",
+    "topics": [
+      "alura",
+      "ios",
+      "swift"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/iQuiz",
+    "demoUrl": null,
+    "updatedAt": "2023-11-21T13:57:35Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "aluraviagens",
+    "name": "AluraViagens",
+    "description": "💙🌍✈️ Alura Viagens - Your Next Adventure Starts Here! - The Alura Viagens is a project created by Alura with the intention of creating a travel app interface. | 🔴 Stopped",
+    "technologies": [
+      "Swift",
+      "Alura",
+      "iOS"
+    ],
+    "language": "Swift",
+    "topics": [
+      "alura",
+      "ios",
+      "swift"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/AluraViagens",
+    "demoUrl": null,
+    "updatedAt": "2023-11-21T13:59:49Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "proffy",
+    "name": "Proffy",
+    "description": "The project made to connect teachers to students, made in Next Level Week #2 🚀 @Rocketseat | 🔴 Stopped...",
+    "technologies": [
+      "TypeScript",
+      "Acesse",
+      "CSS",
+      "Expo",
+      "Full Stack",
+      "HTML",
+      "Proffy",
+      "Projeto"
+    ],
+    "language": "TypeScript",
+    "topics": [
+      "acesse",
+      "css3",
+      "expo",
+      "full-stack",
+      "html5",
+      "proffy",
+      "projeto",
+      "react-native",
+      "reactjs",
+      "tecnologias",
+      "typescript"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/Proffy",
+    "demoUrl": null,
+    "updatedAt": "2021-03-26T15:01:48Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "happy",
+    "name": "Happy",
+    "description": "The project made to connect people to orphanages, made in Next Level Week #3 🚀 @Rocketseat | 🔴 Stopped",
+    "technologies": [
+      "TypeScript",
+      "CSS",
+      "Express",
+      "Fullstack",
+      "Hooks",
+      "HTML",
+      "Projeto",
+      "React Hooks"
+    ],
+    "language": "TypeScript",
+    "topics": [
+      "css3",
+      "express",
+      "fullstack",
+      "hooks",
+      "html5",
+      "projeto",
+      "react-hooks",
+      "react-native",
+      "react-router",
+      "reactjs",
+      "sqlite3",
+      "tecnologias",
+      "typescript"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/Happy",
+    "demoUrl": null,
+    "updatedAt": "2021-04-05T15:30:19Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "typescript-javascript",
+    "name": "Typescript-Javascript",
+    "description": "📚 Study Repository",
+    "technologies": [
+      "JavaScript",
+      "TypeScript"
+    ],
+    "language": "JavaScript",
+    "topics": [
+      "javascript",
+      "typescript"
+    ],
+    "stars": 1,
+    "githubUrl": "https://github.com/WesleyReboucas/Typescript-Javascript",
+    "demoUrl": null,
+    "updatedAt": "2021-01-18T19:37:56Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "plant-manager",
+    "name": "plant-manager",
+    "description": "💚🏡🌱 Plant Manager - Your Personal Garden in your Hand - The Plant Manager is an application to help you create different plants in your home! | 🚧 In Progress...",
+    "technologies": [
+      "TypeScript"
+    ],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/plant-manager",
+    "demoUrl": null,
+    "updatedAt": "2024-03-22T20:35:09Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "petshop",
+    "name": "PetShop",
+    "description": "The PetShop Form is a project created by Alura with the intention of creating a blog with tips about your Pet. | 🔴 Stopped...",
+    "technologies": [
+      "CSS",
+      "Hooks",
+      "Json Server",
+      "React",
+      "Router Dom"
+    ],
+    "language": "CSS",
+    "topics": [
+      "hooks",
+      "json-server",
+      "reactjs",
+      "router-dom"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/PetShop",
+    "demoUrl": null,
+    "updatedAt": "2021-04-04T21:33:45Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "notesapp",
+    "name": "NotesApp",
+    "description": "The Note App is a project designed by Alura with the intention of creating a page where it is possible to create, categorize and delete notes. | 🔴 Stopped...",
+    "technologies": [
+      "CSS",
+      "Alura",
+      "Hooks",
+      "React"
+    ],
+    "language": "CSS",
+    "topics": [
+      "alura",
+      "hooks",
+      "reactjs"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/NotesApp",
+    "demoUrl": null,
+    "updatedAt": "2021-04-04T23:21:42Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "git-commands",
+    "name": "Git-Commands",
+    "description": "Simple commands to Git",
+    "technologies": [
+      "Git"
+    ],
+    "language": null,
+    "topics": [
+      "git"
+    ],
+    "stars": 4,
+    "githubUrl": "https://github.com/WesleyReboucas/Git-Commands",
+    "demoUrl": null,
+    "updatedAt": "2020-11-06T22:21:57Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "smartbank",
+    "name": "SmartBank",
+    "description": "The Smart Bank is a project created by Alura with the intention of creating a bank interface. | 🔴 Stopped",
+    "technologies": [
+      "JavaScript",
+      "React",
+      "Styled Components"
+    ],
+    "language": "JavaScript",
+    "topics": [
+      "reactjs",
+      "styled-components"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/SmartBank",
+    "demoUrl": null,
+    "updatedAt": "2021-04-14T21:54:10Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "registrationform",
+    "name": "RegistrationForm",
+    "description": "The Registration Form is a project created by Alura with the intention of creating a form with its due validations. | 🔴 Stopped...",
+    "technologies": [
+      "JavaScript",
+      "Forms",
+      "React"
+    ],
+    "language": "JavaScript",
+    "topics": [
+      "forms",
+      "reactjs"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/RegistrationForm",
+    "demoUrl": null,
+    "updatedAt": "2021-04-04T23:22:48Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "nodejs-with-express",
+    "name": "Nodejs-with-Express",
+    "description": "Criando APIs REST em Node com Express.",
+    "technologies": [
+      "JavaScript"
+    ],
+    "language": "JavaScript",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/Nodejs-with-Express",
+    "demoUrl": null,
+    "updatedAt": "2022-03-06T00:58:08Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "react-auth0",
+    "name": "React-Auth0",
+    "description": "Learning how to implement Auth0 in React Js | 📚 Study Repository",
+    "technologies": [
+      "JavaScript",
+      "Auth0",
+      "React"
+    ],
+    "language": "JavaScript",
+    "topics": [
+      "auth0",
+      "reactjs"
+    ],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/React-Auth0",
+    "demoUrl": null,
+    "updatedAt": "2021-01-17T12:43:49Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "alura-books",
+    "name": "alura-books",
+    "description": "Public repository for alura-books.",
+    "technologies": [
+      "HTML"
+    ],
+    "language": "HTML",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/alura-books",
+    "demoUrl": null,
+    "updatedAt": "2024-04-03T11:20:25Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "cook-app",
+    "name": "cook-app",
+    "description": "Public repository for cook-app.",
+    "technologies": [
+      "TypeScript"
+    ],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/cook-app",
+    "demoUrl": null,
+    "updatedAt": "2024-03-25T12:10:11Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "wesleyreboucas",
+    "name": "WesleyReboucas",
+    "description": "Public repository for WesleyReboucas.",
+    "technologies": [],
+    "language": null,
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/WesleyReboucas",
+    "demoUrl": null,
+    "updatedAt": "2022-05-10T16:34:13Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "jornadamilhas",
+    "name": "JornadaMilhas",
+    "description": "Public repository for JornadaMilhas.",
+    "technologies": [
+      "TypeScript"
+    ],
+    "language": "TypeScript",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/JornadaMilhas",
+    "demoUrl": null,
+    "updatedAt": "2024-01-30T20:02:34Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "id": "devquiz",
+    "name": "DevQuiz",
+    "description": "Public repository for DevQuiz.",
+    "technologies": [
+      "Makefile"
+    ],
+    "language": "Makefile",
+    "topics": [],
+    "stars": 0,
+    "githubUrl": "https://github.com/WesleyReboucas/DevQuiz",
+    "demoUrl": null,
+    "updatedAt": "2021-04-21T22:50:18Z",
+    "fork": false,
+    "archived": false
+  }
+]

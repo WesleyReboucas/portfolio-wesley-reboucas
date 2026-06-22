@@ -40,4 +40,24 @@ export const projectsSchema = z.array(projectSchema).superRefine((projects, cont
   });
 });
 
+export const featuredProjectsSchema = z
+  .array(idSchema)
+  .min(1)
+  .max(3)
+  .superRefine((projectIds, context) => {
+    const seen = new Set<string>();
+
+    projectIds.forEach((projectId, index) => {
+      if (seen.has(projectId)) {
+        context.addIssue({
+          code: "custom",
+          message: `Duplicate featured project id: ${projectId}`,
+          path: [index],
+        });
+      }
+
+      seen.add(projectId);
+    });
+  });
+
 export type Project = z.infer<typeof projectSchema>;
