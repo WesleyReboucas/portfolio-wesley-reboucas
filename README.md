@@ -31,5 +31,4 @@ npm run build
 
 ## Status
 
-Fase 1 — Base.
-
+Fase 2 — Design System.

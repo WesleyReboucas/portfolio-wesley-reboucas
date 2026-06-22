@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "./tokens.css";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --color-black: var(--portfolio-color-black);
   --color-soft-black: var(--portfolio-color-soft-black);

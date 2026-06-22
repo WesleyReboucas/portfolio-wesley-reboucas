@@ -1,19 +1,45 @@
 import { notFound } from "next/navigation";
 
+import { Footer, Header, HeroSection } from "@/components/organisms";
+
 const pageContent = {
   pt: {
-    eyebrow: "Portfólio profissional",
-    title: "Wesley Rebouças",
+    actions: {
+      contact: "Contato",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+    },
+    footer: {
+      copyright: `© ${new Date().getFullYear()} Wesley Rebouças`,
+      credit: "Projetado e desenvolvido por Wesley Rebouças.",
+    },
     headline:
       "Engenheiro de Software orientado a produto, construindo soluções úteis com design, clareza e impacto.",
-    status: "Base técnica configurada",
+    label: "Portfólio profissional",
+    menuLabel: "Navegação principal",
+    name: "Wesley Rebouças",
+    status: "Design system configurado",
+    summary:
+      "A estrutura visual está pronta para receber o conteúdo profissional nas próximas fases.",
   },
   en: {
-    eyebrow: "Professional portfolio",
-    title: "Wesley Rebouças",
+    actions: {
+      contact: "Contact",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+    },
+    footer: {
+      copyright: `© ${new Date().getFullYear()} Wesley Rebouças`,
+      credit: "Designed and built by Wesley Rebouças.",
+    },
     headline:
       "Product-minded Full Stack Engineer building useful software with design, clarity and impact.",
-    status: "Technical foundation configured",
+    label: "Professional portfolio",
+    menuLabel: "Main navigation",
+    name: "Wesley Rebouças",
+    status: "Design system configured",
+    summary:
+      "The visual foundation is ready to receive professional content in the next phases.",
   },
 } as const;
 
@@ -31,28 +57,81 @@ export default async function LocalePage({ params }: LocalePageProps) {
   }
 
   const content = pageContent[locale];
+  const homeHref = `/${locale}`;
 
   return (
-    <main>
-      <section className="bg-black text-off-white">
-        <div className="container-page flex min-h-[calc(100dvh-4.5rem)] flex-col justify-center py-section-mobile md:py-section">
-          <p className="label text-medium-gray">{content.eyebrow}</p>
-          <h1 className="mt-6 text-hero-mobile font-semibold leading-hero tracking-hero md:text-hero">
-            {content.title}
-          </h1>
-          <p className="mt-8 max-w-4xl text-2xl leading-snug tracking-tight text-light-gray md:text-4xl">
-            {content.headline}
-          </p>
-          <p className="mt-12 flex items-center gap-3 text-sm text-medium-gray">
-            <span
-              aria-hidden="true"
-              className="size-2 rounded-full bg-accent-green"
-            />
-            {content.status}
-          </p>
-        </div>
-      </section>
-    </main>
+    <>
+      <Header
+        activeLocale={locale}
+        homeHref={homeHref}
+        menuLabel={content.menuLabel}
+        navigation={[]}
+      />
+      <main>
+        <HeroSection
+          actions={[
+            {
+              href: "https://www.linkedin.com/in/wesleyreboucas/",
+              icon: "external",
+              variant: "primary",
+              children: content.actions.linkedin,
+            },
+            {
+              href: "https://github.com/WesleyReboucas",
+              icon: "external",
+              variant: "secondary",
+              children: content.actions.github,
+            },
+            {
+              href: "mailto:wesley.reboucas@gmail.com",
+              icon: "email",
+              variant: "ghost",
+              children: content.actions.contact,
+            },
+          ]}
+          headline={content.headline}
+          label={content.label}
+          name={content.name}
+          socialLinks={[
+            {
+              href: "https://www.linkedin.com/in/wesleyreboucas/",
+              icon: "linkedin",
+              label: "LinkedIn",
+            },
+            {
+              href: "https://github.com/WesleyReboucas",
+              icon: "github",
+              label: "GitHub",
+            },
+            {
+              href: "mailto:wesley.reboucas@gmail.com",
+              icon: "email",
+              label: "Email",
+            },
+          ]}
+          status={content.status}
+          summary={content.summary}
+        />
+      </main>
+      <Footer
+        copyright={content.footer.copyright}
+        credit={content.footer.credit}
+        homeHref={homeHref}
+        links={[
+          {
+            href: "https://www.linkedin.com/in/wesleyreboucas/",
+            label: "LinkedIn",
+          },
+          {
+            href: "https://github.com/WesleyReboucas",
+            label: "GitHub",
+          },
+          {
+            href: "mailto:wesley.reboucas@gmail.com",
+            label: "Email",
+          },
+        ]}
+      />
+    </>
   );
 }
-
