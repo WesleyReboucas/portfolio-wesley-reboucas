@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { cn } from "@/lib/utils/cn";
@@ -17,13 +18,18 @@ export function Logo({
     <Link
       aria-label={label}
       className={cn(
-        "inline-grid size-10 place-items-center rounded-small border border-current/20 text-sm font-semibold tracking-[-0.04em] transition-opacity duration-default hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-blue",
+        "inline-grid size-10 place-items-center transition-opacity duration-default hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-blue",
         className,
       )}
       href={href}
     >
-      WR
+      <Image
+        src="/images/wr-logo-white-blue.svg"
+        alt={label}
+        width={32}
+        height={32}
+        className="h-8 w-8"
+      />
     </Link>
   );
 }
-

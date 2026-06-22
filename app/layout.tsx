@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   },
   description:
     "Portfólio profissional de Wesley Rebouças, engenheiro de software orientado a produto.",
+  icons: {
+    icon: "/images/wr-logo-white-blue.svg",
+    shortcut: "/images/wr-logo-white-blue.svg",
+  },
 };
 
 type RootLayoutProps = Readonly<{
@@ -23,4 +27,3 @@ export default function RootLayout({ children }: RootLayoutProps) {
     </html>
   );
 }
-
