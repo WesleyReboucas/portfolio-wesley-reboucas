@@ -25,7 +25,10 @@ export function AboutSection({
   title,
 }: AboutSectionProps) {
   return (
-    <section className="scroll-mt-18 bg-off-white py-section-mobile md:py-section" id={id}>
+    <section
+      className="scroll-mt-18 bg-off-white py-section-mobile md:py-section"
+      id={id}
+    >
       <Container className="grid gap-16 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <SectionHeading label={label} title={title} />
@@ -42,4 +45,3 @@ export function AboutSection({
     </section>
   );
 }
-

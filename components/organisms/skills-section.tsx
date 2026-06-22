@@ -25,7 +25,10 @@ export function SkillsSection({
   title,
 }: SkillsSectionProps) {
   return (
-    <section className="dark scroll-mt-18 bg-black py-section-mobile text-white md:py-section" id={id}>
+    <section
+      className="dark scroll-mt-18 bg-black py-section-mobile text-white md:py-section"
+      id={id}
+    >
       <Container>
         <div className="[&_.text-black]:text-white [&_.text-text-gray]:text-medium-gray">
           <SectionHeading

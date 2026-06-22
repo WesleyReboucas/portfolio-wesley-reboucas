@@ -35,4 +35,4 @@ Zod antes da compilação do Next.js.
 
 ## Status
 
-Fase 3 — Conteúdo estruturado e validação.
+Fase 4 — Home.

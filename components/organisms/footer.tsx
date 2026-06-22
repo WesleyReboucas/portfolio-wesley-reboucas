@@ -12,6 +12,7 @@ type FooterProps = {
   credit: string;
   homeHref: string;
   links: FooterLink[];
+  navigationLabel?: string;
 };
 
 export function Footer({
@@ -19,13 +20,14 @@ export function Footer({
   credit,
   homeHref,
   links,
+  navigationLabel = "Footer",
 }: FooterProps) {
   return (
     <footer className="dark bg-black py-12 text-white">
       <Container className="grid gap-10 md:grid-cols-[auto_1fr] md:items-end">
         <Logo className="border-white/20" href={homeHref} />
         <div className="md:text-right">
-          <nav aria-label="Footer">
+          <nav aria-label={navigationLabel}>
             <ul className="flex flex-wrap gap-x-6 gap-y-3 md:justify-end">
               {links.map((link) => (
                 <li key={link.href}>
@@ -50,4 +52,3 @@ export function Footer({
     </footer>
   );
 }
-

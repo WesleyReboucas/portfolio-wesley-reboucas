@@ -18,7 +18,10 @@ export function ResumeSection({
   title,
 }: ResumeSectionProps) {
   return (
-    <section className="scroll-mt-18 bg-off-white py-section-mobile md:py-section" id={id}>
+    <section
+      className="scroll-mt-18 bg-off-white py-section-mobile md:py-section"
+      id={id}
+    >
       <Container className="grid items-end gap-10 lg:grid-cols-12">
         <div className="lg:col-span-8">
           <SectionHeading
@@ -34,4 +37,3 @@ export function ResumeSection({
     </section>
   );
 }
-

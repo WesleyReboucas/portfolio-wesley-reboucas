@@ -18,7 +18,10 @@ export function ContactSection({
   title,
 }: ContactSectionProps) {
   return (
-    <section className="scroll-mt-18 bg-white py-section-mobile md:py-section" id={id}>
+    <section
+      className="scroll-mt-18 bg-white py-section-mobile md:py-section"
+      id={id}
+    >
       <Container>
         <SectionHeading
           description={description}
@@ -32,4 +35,3 @@ export function ContactSection({
     </section>
   );
 }
-
